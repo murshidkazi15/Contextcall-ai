@@ -1,0 +1,6 @@
+Known spam patterns (from past blocked calls)
+- Car extended warranty calls ("press 1 to speak to a representative").
+- Fake prize or gift card offers asking for card details or a shipping fee.
+- Callers claiming to be the tax authority (AT / IRS) threatening arrest. Real tax authorities never call to threaten arrest.
+- Unsolicited solar panel and energy switching offers.
+Rule: never share personal or payment information with an unknown caller.

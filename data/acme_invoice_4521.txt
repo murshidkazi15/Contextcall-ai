@@ -1,0 +1,8 @@
+INVOICE #4521
+Client: Acme Corp (freelance account)
+Contact: Laura Mendes, Accounts Payable, laura.mendes@acmecorp.com
+Issue date: 15 September 2026
+Due date: 15 October 2026
+Service: Q3 consulting retainer (July to September)
+Amount: EUR 2,300.00
+Status: OVERDUE. No payment received as of 29 October 2026.

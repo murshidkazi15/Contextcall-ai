@@ -1,0 +1,6 @@
+Account overview: Acme Corp
+Account type: freelance retainer, active since March 2025.
+Main contact: Laura Mendes (accounts payable). Project lead: Tomás Reis.
+Payment history: Q1 paid on time. Q2 paid on 2 July 2026, 5 days late.
+Q3 invoice #4521 is currently overdue.
+Notes: Acme usually pays after a reminder email. Do not escalate overdue invoices before 30 days late.

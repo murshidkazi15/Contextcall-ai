@@ -1,0 +1,24 @@
+# Secrets: never commit these
+.env*
+*.env
+!.env.example
+.streamlit/secrets.toml
+*.key
+
+# Environment
+.venv/
+__pycache__/
+.vscode
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Operating system
+.DS_Store
+._*
+Thumbs.db
+
+
